@@ -1,0 +1,15 @@
+# Spin Bath Purity Threshold
+
+> Transfer purity from aligned spin halves to a maximally mixed spinless register with exact conservation of all three total spin components.
+
+- Physical question and resource comparison: README.md
+- Main proof route: science/README.md
+- Assumptions, uniformity in direction, optimal register population and multiplicity permutation: science/packing.md
+- Dimension threshold for engineered maximally mixed baths, sparse construction and character obstruction: science/threshold.md
+- Sharp probability below the threshold, linear-size bath and fixed register-size changes: science/subcritical.md
+- Product spin-half bath, quadratic particle scale and limiting probability: science/product.md
+- Study: learning/README.md, learning/BRIDGE.md, learning/MILESTONES.md
+- Research context and attribution: references/RELATED_WORK.md, references/references.bib
+- Exact finite counts and direct matrix check: verification/README.md
+
+Count the full bath dimension, including multiplicities. Independent spin halves are counted in particles separately. Success is population in one pure register state, with all trials counted. The bath is consumed. Control time, energetic work and large-spin fabrication are outside the model.

@@ -1,0 +1,43 @@
+# Project understanding map
+
+Ten background milestones start with the register and end with spin counting. Twenty research milestones explain first the exact protocol and then why two competing length scales, $`n`$ and $`\sqrt n`$, govern the bath cost. Read the [bridge](BRIDGE.md) for page and equation numbers in Bartlett, Rudolph and Spekkens (BRS).
+
+## Background and preliminaries
+
+| Milestone | Central question | Understanding target | Dependencies and connection | Sources |
+|---|---|---|---|---|
+| M01 Register | Where does the purity go? | Distinguish the measured population of one register level from the purity of the whole system. | Start with the observable that defines success. | [Model](../science/packing.md) |
+| M02 Rank | What can a global unitary change? | Explain why a flat spectrum can be moved onto a chosen subspace only if its rank fits. | M01. The register starts mixed and contributes its entire dimension to the rank. | [Model](../science/packing.md) |
+| M03 Common rotations | Why do the three conserved quantities constrain the same operation? | Relate the generators of joint rotations to commutation of the unitary with every rotation. | M01. The register transforms trivially. | [Bridge](BRIDGE.md) · BRS §II.C |
+| M04 Multiplicity | What distinguishes a spin label, a magnetic number and a copy? | Identify where the rotation acts in the irreducible decomposition. | M03. Only independent copies permit choices of invariant control. | [Bridge](BRIDGE.md) · BRS §II.C |
+| M05 Spin addition | Which spins can two systems produce? | Trace the triangle bounds and unit steps through the singlet and triplet examples. | M04. Parity affects every allowed coupling. | [Bridge](BRIDGE.md) · BRS §III.A.2 |
+| M06 Symmetric spins | Which spin contains an aligned product? | See how lowering from the highest magnetic state generates one symmetric multiplet. | M05. This identifies the occupied input sector. | [Packing](../science/packing.md) |
+| M07 Averaging | How does a missing frame affect spin information? | Explain why the average of a pure spin state on one irreducible copy is maximally mixed on that copy. | M04, M06. The averaged rank is only linear in the particle count. | [Bridge](BRIDGE.md) · BRS §II.C |
+| M08 Dimension weights | How likely is each spin in a maximally mixed bath? | Weight each label by the dimension of one copy times its multiplicity. | M02, M04. Uniform labels would change the physical state. | [Packing](../science/packing.md) |
+| M09 Magnetic counts | How can binomial counts recover spin counts? | Subtract adjacent magnetic populations to isolate copies with a given highest weight. | M04–M05, M08. This gives the available spin distribution. | [Packing](../science/packing.md) |
+| M10 Mixed spin scale | Why does a mixed sample have little extensive spin? | Add squared spins in expectation and explain how a second moment controls tails. | M09. The mixture occupies a much narrower scale than the aligned state. | [Packing](../science/packing.md) |
+
+## Research and innovation
+
+| Milestone | Central question | Understanding target | Dependencies and connection | Sources |
+|---|---|---|---|---|
+| M11 Direction independence | Why is averaging exact for every input direction? | Move a rotation through the invariant unitary and remove it under the partial trace. | M01, M03, M07. This requires no physical randomization. | [Packing](../science/packing.md) |
+| M12 Register benchmark | What capacity could unrestricted control reach? | Count the available register-zero states and explain why the bath dimension cancels. | M02, M06, M11. This fixes the demanding register size. | [Packing](../science/packing.md) |
+| M13 Two spin laws | What changes between occupied and available space? | Compare coupling a bath to the maximal spin with coupling it to mixed particles. | M08–M12. The bath weights must be identical in both laws. | [Packing](../science/packing.md) |
+| M14 Multiplicity packing | Which occupied copies can reach register zero? | Take the smaller rank in each sector and complete the assignments to a permutation. | M04, M13. This supplies a conserving unitary and an upper bound. | [Packing](../science/packing.md) |
+| M15 Four-spin obstruction | Why does the bit still fail sometimes? | Locate the spare copies in spin 1 and the missing capacity in spin 2. | M14. Direct matrices test the distinction between spin and magnetic number. | [Four spins](../verification/four_spins.py) |
+| M16 Overlap | How does the floor in the benchmark affect the error? | Translate the smaller-rank formula to total variation with a uniform rounding bound. | M12–M14. Closeness of two laws becomes the goal. | [Packing](../science/packing.md) |
+| M17 One giant spin | Why can a large dimension be wasted? | Compare the broad occupied law with the narrow available window at a single large spin. | M10, M13, M16. Distinct labels are essential. | [Threshold](../science/threshold.md) |
+| M18 Grid | What spacing and width can help both laws? | Relate the pitch to the mixed width and the span to the aligned width. | M10, M17. Multiplying label count by spin cost predicts the dimension scale. | [Threshold](../science/threshold.md) |
+| M19 Cancellation | Why can one work with uniform grid positions? | Cancel spin dimensions in the coupling rule and telescope the mixed kernel. | M08–M09, M18. The remaining weight is uniformly bounded. | [Threshold](../science/threshold.md) |
+| M20 Smoothing | Why does the grid approximate an interval? | Bound a unit translation by a kernel peak and a long translation by the displaced interval fraction. | M16, M19. This proves sufficiency at any fixed accuracy. | [Threshold](../science/threshold.md) |
+| M21 High-spin tail | Can most bath mass escape to huge spins? | Count which narrow available neighborhoods a broad occupied law can meet under the budget. | M10, M17–M18. A bounded fraction of mass must stay at linear spin or below if error vanishes. | [Threshold](../science/threshold.md) |
+| M22 Rotation witness | How can a small angle detect a residual mismatch? | Multiply normalized traces and bound their expectation difference by total variation. | M03, M16, M21. The retained mass keeps the bath factor positive. | [Threshold](../science/threshold.md) |
+| M23 Dimension threshold | What does vanishing error require beyond a fixed target? | Apply the witness along bounded-ratio subsequences and the grid with each desired accuracy. | M20–M22. This gives both directions of the dimension theorem. | [Threshold](../science/threshold.md) |
+| M24 Smaller budgets | Which transfer still works when the grid cannot fit? | Identify the low-spin occupied contribution meeting available weight from spins near the aligned spin. | M13, M21. The two useful bath regions are disjoint. | [Half ceiling](../science/subcritical.md) |
+| M25 Mass balance | Why does the upper bound stop at one half? | Balance two disjoint weights while paying for at least one large spin, and adjust for a changed register size. | M12, M24. The dimension cap gives a second bound near linear cost. | [Half ceiling](../science/subcritical.md) |
+| M26 Whole copies | How can linear size mimic mixed-spin statistics? | Bin low spins, round to whole multiplets and compare the nested coupling intervals. | M05, M09, M25. Coupling the rounded component to the aligned input attains the bound. | [Construction](../science/subcritical.md) |
+| M27 Ordinary particles | What goes wrong for a bath of too few mixed spin halves? | Separate the centers at subquadratic particle count and use the rotation witness at quadratic count. | M10, M22. A fixed product spectrum changes the cost. | [Product bath](../science/product.md) |
+| M28 Broad bath | Why do enough independent spins work? | Use local binomial ratios to compare coupled laws uniformly away from the two tails. | M09–M10, M27. This gives the sufficient particle count. | [Product bath](../science/product.md) |
+| M29 Crossover | What happens at quadratic particle count? | Turn the finite differences into densities and explain why the overlap is strictly intermediate. | M16, M27–M28. The finite checks approach this limit. | [Product bath](../science/product.md) · [Checks](../verification/README.md) |
+| M30 Resource choice | When does a bath dimension predict reset quality? | Contrast a single multiplet, an optimized direct sum and independent spins. Separate the proved threshold from the unknown optimal curve at a fixed critical ratio. | M17, M23, M26, M29. The answer depends on control and spectrum as well as size. | [Science map](../science/README.md) · [Related work](../references/RELATED_WORK.md) |
