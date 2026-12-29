@@ -10,7 +10,7 @@ Replace the optimized bath by $`m=m_n`$ independent maximally mixed spin-½ part
 
 In the [rotation test](threshold.md#a-bounded-rotation-test-still-detects-the-aligned-input), the bath factor at $`x=1/n`$ is $`\cos(1/n)^m`$. Along any subsequence with $`m=O(n^2)`$, it stays bounded away from zero while the aligned-minus-mixed factor tends to $`\sin(1)-1`$. This proves necessity.
 
-If $`m=o(n^2)`$, the bath spin divided by $`n`$ vanishes in probability by its second moment. Thus the occupied law $`P`$ concentrates at $`k/n=1/2`$. The available law $`Q=r_{m+n}`$ concentrates at $`k/n=0`$. Such a bath can have exponential dimension while failing almost completely.
+If $`m=o(n^2)`$, the bath spin divided by $`n`$ vanishes in probability by its second moment. Thus the occupied law *P* concentrates at $`k/n=1/2`$. The available law $`Q=r_{m+n}`$ concentrates at $`k/n=0`$. Such a bath can have exponential dimension while failing almost completely.
 
 For sufficiency put $`a_n=t/\sqrt m`$ and suppose $`a_n\to0`$. Define $`h_m(\ell)=r_m(\ell)/d_\ell=f_m(\ell)-f_m(\ell+1)`$ as in [magnetic counting](packing.md#two-distributions-on-total-spin). For an allowed total spin $`k`$, coupling a fixed spin $`j\le t`$ of the source parity gives probability
 

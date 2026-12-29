@@ -14,13 +14,13 @@ Here $`x_+=\max(x,0)`$. Thus a budget of $`2n`$ reaches one half in the limit. E
 
 ## Why only one transfer survives
 
-Recall the exact overlap $`\sum_k\min(P_k,c_nQ_k)`$ from [packing](packing.md), now with $`c_n\to1/\alpha`$. Under $`P`$ the bath couples to a spin $`t=n/2`$. Under $`Q`$ it couples to a mixed spin of typical size $`\sqrt n`$.
+Recall the exact overlap $`\sum_k\min(P_k,c_nQ_k)`$ from [packing](packing.md), now with $`c_n\to1/\alpha`$. Under *P* the bath couples to a spin $`t=n/2`$. Under $`Q`$ it couples to a mixed spin of typical size $`\sqrt n`$.
 
-Fix $`0\lt\delta\lt1/10`$ and $`A\gt1`$. We bound the overlap contributed by the part of $`P`$ originating at bath spins $`\ell\ge\delta n`$.
+Fix $`0\lt\delta\lt1/10`$ and $`A\gt1`$. We bound the overlap contributed by the part of *P* originating at bath spins $`\ell\ge\delta n`$.
 
-1. Total spins $`k\lt2\delta n`$ receive $`O(\delta^2)`$ mass under $`P`$ for large $`n`$. Only $`|\ell-t|\lt2\delta n`$ can contribute there. In the spin addition formula the denominator is then of order $`n^2`$ and the sum of $`d_k`$ over those small spins is $`O(\delta^2 n^2)`$.
+1. Total spins $`k\lt2\delta n`$ receive $`O(\delta^2)`$ mass under *P* for large $`n`$. Only $`|\ell-t|\lt2\delta n`$ can contribute there. In the spin addition formula the denominator is then of order $`n^2`$ and the sum of $`d_k`$ over those small spins is $`O(\delta^2 n^2)`$.
 2. Apart from $`3/(4A^2)`$ mass, $`Q`$ lies within $`A\sqrt n`$ of occupied bath labels. For $`k\ge2\delta n`$, these labels are at least $`\delta n`$ eventually. There are at most $`D_n/(2\delta n)`$ of them. Their neighborhoods cover $`O(AD_n/(\delta\sqrt n))`$ possible total spins.
-3. Each point mass conditional on $`\ell\ge\delta n`$ under $`P`$ is at most $`1/d_t+1/d_\ell`$. Its contribution within the neighborhoods is therefore $`O(AD_n/(\delta^2 n^{3/2}))=o(1)`$.
+3. Each point mass conditional on $`\ell\ge\delta n`$ under *P* is at most $`1/d_t+1/d_\ell`$. Its contribution within the neighborhoods is therefore $`O(AD_n/(\delta^2 n^{3/2}))=o(1)`$.
 
 The remaining occupied mass originates at $`\ell\lt\delta n`$, with total weight $`L`$. It lands within $`\delta n`$ of $`t`$. Up to the same tail bound, the available mass there originates at $`|\ell-t|\lt2\delta n`$, with total weight $`U`$. These bath regions are disjoint. Combining the estimates gives
 

@@ -59,7 +59,7 @@ Suppose a subsequence has $`D_n\le Cn^{3/2}`$ and error tending to zero. Exact p
 
 If the bath label is $`\ell`$, a draw under $`Q`$ is within $`A\sqrt n`$ of $`\ell`$ except with probability at most $`3/(4A^2)`$ by the second moment of the mixed spin and the triangle rule. Above $`k\ge Rn/2`$ for fixed $`R\ge2`$, such neighborhoods eventually come only from labels $`\ell\ge Rn/3`$. There are at most $`3C\sqrt n/(2R)`$ distinct such labels, because each costs at least $`2Rn/3`$ dimensions.
 
-Let $`U_R`$ be their union of neighborhoods. Each contains at most $`4A\sqrt n+2`$ possible half-integer labels, including both parities. Under $`P`$, all draws from $`\ell\ge Rn`$ have $`k\ge Rn/2`$, and each conditional point probability is at most $`2/(n+1)`$ by spin addition. Counting the points inside $`U_R`$ and testing its complement above $`Rn/2`$ gives
+Let $`U_R`$ be their union of neighborhoods. Each contains at most $`4A\sqrt n+2`$ possible half-integer labels, including both parities. Under *P*, all draws from $`\ell\ge Rn`$ have $`k\ge Rn/2`$, and each conditional point probability is at most $`2/(n+1)`$ by spin addition. Counting the points inside $`U_R`$ and testing its complement above $`Rn/2`$ gives
 
 ```math
 \sum_{\ell\ge Rn} w_\ell

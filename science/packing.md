@@ -41,7 +41,7 @@ P_k=\sum_\ell w_\ell H(t,\ell;k),\qquad
 Q_k=\sum_{j,\ell}r_n(j)w_\ell H(j,\ell;k).
 ```
 
-The occupied input has law $`P`$. A uniform draw from the available register-zero subspace has law $`Q`$. Neither law requires measuring a charge.
+The occupied input has law *P*. A uniform draw from the available register-zero subspace has law $`Q`$. Neither law requires measuring a charge.
 
 For later use put $`f_n(x)=2^{-n}\binom{n}{n/2-x}`$, with zero for invalid lower indices. Each spin $`j`$ contains one state of each magnetic number from $`-j`$ to $`j`$. Subtracting counts for magnetic numbers $`j`$ and $`j+1`$ gives
 
