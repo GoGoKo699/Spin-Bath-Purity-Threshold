@@ -19,6 +19,10 @@ Choose a grid of bath spins separated by a small multiple of $`\sqrt n`$ and spa
 
 The model permits arbitrary spin representations and unrestricted global conserving control. The particles and bath are consumed. The result concerns the purity of a specified initially mixed register. It does not price hardware for large spins, control time, gate count or mechanical work.
 
+## Can one very large spin replace a bath?
+
+For a product of maximally mixed spins of arbitrary sizes, remove the largest spin from the variance calculation. Perfect reset in the limit is possible exactly when the remaining variance divided by $`n^2`$ diverges. Two spins of size $`n^2`$ suffice. One spin of any size alone fails. [Proof and example](science/product-spins.md)
+
 ## Read and reproduce
 
 - [Scientific account](science/README.md) · [Finite optimum and four-spin example](science/packing.md)
