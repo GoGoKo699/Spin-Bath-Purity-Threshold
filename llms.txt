@@ -13,3 +13,9 @@
 - Exact finite counts and direct matrix check: verification/README.md
 
 Count the full bath dimension, including multiplicities. Independent spin halves are counted in particles separately. Success is population in one pure register state, with all trials counted. The bath is consumed. Control time, energetic work and large-spin fabrication are outside the model.
+
+## Can one very large spin replace a bath?
+
+[Result, assumptions and limitations](science/product-spins.md) · [Worked question](learning/README.md) · [Finite check](verification/check_product_spins.py)
+
+Compare adding one very large irreducible spin with adding two. For the first addition, examine the offset from the large spin. For the second, look for an interval over which every allowed coupling contributes.
